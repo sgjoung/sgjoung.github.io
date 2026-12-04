@@ -21,7 +21,10 @@ author_profile: true
 
 -----
 ## **News** 
-- (Nov 2026) 제22회 한국 대학생 산업공학 프로젝트 경진대회 **장려상** 수상 🏆
+- (Dec 2026) 대한산업공학회 제22회 석사 논문 경진대회 **우수상** 수상 🏆
+  - 주제: Route Optimization Model for Food Delivery Platforms under Rider Acceptance Uncertainty
+  - 참여: <ins>이영기<ins>
+- (Nov 2026) 대한산업공학회 제22회 한국 대학생 산업공학 프로젝트 경진대회 **장려상** 수상 🏆
   - 주제: 고층 건물 수직배송 효율화를 위한 3D 적재
   - 참여: <ins>배서연<ins>
 - (Nov 2025) 2025 공학교육 캡스톤디자인 경진대회 **우수상** 수상 🏆
